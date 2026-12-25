@@ -1,0 +1,34 @@
+{
+  "observed_at": 99,
+  "models": [
+    {
+      "id": "example/alpha",
+      "declared": [
+        "text",
+        "code"
+      ],
+      "verified": {
+        "text": 99
+      },
+      "price": {
+        "catalog_zero": true,
+        "attested_at": 99
+      },
+      "cooldown_until": 0,
+      "outcome": "known"
+    },
+    {
+      "id": "example/beta",
+      "declared": [
+        "text"
+      ],
+      "verified": {},
+      "price": {
+        "catalog_zero": true,
+        "attested_at": null
+      },
+      "cooldown_until": 101,
+      "outcome": "unverified"
+    }
+  ]
+}
